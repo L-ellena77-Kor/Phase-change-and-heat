@@ -3,7 +3,7 @@
    ⚠️ 배포 후 GAS 웹앱 URL을 아래 GAS_URL 에 반드시 채워 넣어야 합니다.
    (gas/README.md 참고)
    ============================================================ */
-const GAS_URL = "여기에_배포된_Apps_Script_웹앱_URL을_붙여넣으세요";
+const GAS_URL = "https://script.google.com/macros/s/AKfycbyG-cSslhL5DDibtHbf838479rUfQlXY_zejdPy7wJxQlu1LOb0c9N8OdLBTsjbY_fk/exec";
 
 // Apps Script CORS 프리플라이트를 피하기 위해 text/plain 으로 전송하고
 // 서버(Code.gs)에서 JSON.parse 로 직접 파싱합니다.
